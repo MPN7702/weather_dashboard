@@ -1,6 +1,6 @@
 {
   "Sysslebäck": {
-    "score": 2,
+    "score": 4,
     "season_closed": true,
     "rain14": 7.6,
     "temp14": -4.9
@@ -24,13 +24,13 @@
     "temp14": -4.6
   },
   "Stöllet": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 4.2,
     "temp14": -2.3
   },
   "Ambjörby": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 4.9,
     "temp14": -3.8
@@ -72,43 +72,43 @@
     "temp14": -3.9
   },
   "Sunne": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 6.1,
     "temp14": -0.9
   },
   "Munkfors": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 7.2,
     "temp14": -1.6
   },
   "Hagfors": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 6.2,
     "temp14": -2.5
   },
   "Ekshärad": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 3.4,
     "temp14": -2.7
   },
   "Råda": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 5.8,
     "temp14": -2.4
   },
   "Forshaga": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 7.6,
     "temp14": -0.7
   },
   "Kil": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 6.2,
     "temp14": -0.9
@@ -126,7 +126,7 @@
     "temp14": -1.4
   },
   "Kristinehamn": {
-    "score": 4,
+    "score": 2,
     "season_closed": true,
     "rain14": 4.7,
     "temp14": -0.2
@@ -144,7 +144,7 @@
     "temp14": -1.4
   },
   "Karlstad": {
-    "score": 8,
+    "score": 4,
     "season_closed": true,
     "rain14": 6.3,
     "temp14": -0.4
@@ -174,7 +174,7 @@
     "temp14": -2.1
   },
   "Åmotfors": {
-    "score": 4,
+    "score": 8,
     "season_closed": true,
     "rain14": 5.0,
     "temp14": -1.1
