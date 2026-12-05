@@ -12998,9 +12998,9 @@
     },
     "2026-12-05": {
       "minTemp": -5.0,
-      "maxTemp": 3.5,
+      "maxTemp": 3.9,
       "rainAmount": 0.1,
-      "windSpeed": 7.5,
+      "windSpeed": 7.3,
       "rainHours": [
         "23:00"
       ],
@@ -13011,13 +13011,13 @@
     "dmi_seamless": {
       "samples": 240,
       "actual_days": 82,
-      "temp_error": 1.07,
+      "temp_error": 1.06,
       "min_temp_error": 1.2,
       "max_temp_error": 0.93,
       "min_temp_bias": 0.34,
       "max_temp_bias": 0.41,
       "rain_error": 1.2,
-      "wind_error": 2.53,
+      "wind_error": 2.52,
       "wind_bias": -2.19,
       "rain_bias": -0.23,
       "rain_timing_score": 79.3,
@@ -13040,7 +13040,7 @@
       "min_temp_error": 1.21,
       "max_temp_error": 0.81,
       "min_temp_bias": 0.33,
-      "max_temp_bias": 0.08,
+      "max_temp_bias": 0.07,
       "rain_error": 1.35,
       "wind_error": 2.36,
       "wind_bias": -2.23,
