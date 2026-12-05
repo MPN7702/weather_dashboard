@@ -13000,7 +13000,7 @@
       "minTemp": -5.0,
       "maxTemp": 3.5,
       "rainAmount": 0.1,
-      "windSpeed": 7.8,
+      "windSpeed": 7.5,
       "rainHours": [
         "23:00"
       ],
@@ -13042,7 +13042,7 @@
       "min_temp_bias": 0.33,
       "max_temp_bias": 0.08,
       "rain_error": 1.35,
-      "wind_error": 2.37,
+      "wind_error": 2.36,
       "wind_bias": -2.23,
       "rain_bias": -0.18,
       "rain_timing_score": 76.4,
@@ -13068,7 +13068,7 @@
       "max_temp_bias": 0.1,
       "rain_error": 1.16,
       "wind_error": 2.67,
-      "wind_bias": -2.35,
+      "wind_bias": -2.34,
       "rain_bias": -0.4,
       "rain_timing_score": 75.5,
       "rain_avg_deviation": -0.3,
