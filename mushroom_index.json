@@ -24,7 +24,7 @@
     "temp14": -3.6
   },
   "Stöllet": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 9.3,
     "temp14": -1.6
@@ -48,7 +48,7 @@
     "temp14": -2.1
   },
   "Östmark": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 7.6,
     "temp14": -2.7
@@ -90,13 +90,13 @@
     "temp14": -1.9
   },
   "Ekshärad": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 8.6,
     "temp14": -2.4
   },
   "Råda": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 9.6,
     "temp14": -2.0
@@ -144,7 +144,7 @@
     "temp14": -1.2
   },
   "Karlstad": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 8.5,
     "temp14": 0.1
