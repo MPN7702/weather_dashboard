@@ -60,7 +60,7 @@
     "temp14": -2.6
   },
   "Lekvattnet": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 7.8,
     "temp14": -0.7
@@ -78,7 +78,7 @@
     "temp14": -0.2
   },
   "Munkfors": {
-    "score": 4,
+    "score": 8,
     "season_closed": true,
     "rain14": 11.3,
     "temp14": -0.7
@@ -150,13 +150,13 @@
     "temp14": 0.5
   },
   "Grums": {
-    "score": 0,
+    "score": 4,
     "season_closed": true,
     "rain14": 5.8,
     "temp14": 0.2
   },
   "Säffle": {
-    "score": 0,
+    "score": 4,
     "season_closed": true,
     "rain14": 7.1,
     "temp14": 0.9
@@ -168,25 +168,25 @@
     "temp14": 0.1
   },
   "Charlottenberg": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 8.7,
     "temp14": -0.8
   },
   "Åmotfors": {
-    "score": 4,
+    "score": 0,
     "season_closed": true,
     "rain14": 8.7,
     "temp14": -0.2
   },
   "Edane": {
-    "score": 0,
+    "score": 4,
     "season_closed": true,
     "rain14": 7.0,
     "temp14": -0.6
   },
   "Vålberg": {
-    "score": 0,
+    "score": 4,
     "season_closed": true,
     "rain14": 5.9,
     "temp14": -0.0
