@@ -13459,8 +13459,8 @@
   },
   "actual": {
     "2026-09-15": {
-      "minTemp": 9.0,
-      "maxTemp": 15.4,
+      "minTemp": 9.5,
+      "maxTemp": 15.8,
       "rainAmount": 9.1,
       "windSpeed": 12.9,
       "rainHours": [
@@ -13479,8 +13479,8 @@
       "weathercode": 3
     },
     "2026-09-16": {
-      "minTemp": 9.7,
-      "maxTemp": 16.5,
+      "minTemp": 10.2,
+      "maxTemp": 17.0,
       "rainAmount": 1.2,
       "windSpeed": 12.6,
       "rainHours": [
@@ -13492,8 +13492,8 @@
       "weathercode": 3
     },
     "2026-09-17": {
-      "minTemp": 8.4,
-      "maxTemp": 14.7,
+      "minTemp": 8.9,
+      "maxTemp": 15.2,
       "rainAmount": 1.3,
       "windSpeed": 6.8,
       "rainHours": [
@@ -13508,8 +13508,8 @@
       "weathercode": 3
     },
     "2026-09-18": {
-      "minTemp": 9.3,
-      "maxTemp": 15.7,
+      "minTemp": 9.8,
+      "maxTemp": 16.2,
       "rainAmount": 3.5,
       "windSpeed": 14.2,
       "rainHours": [
@@ -13530,8 +13530,8 @@
       "weathercode": 51
     },
     "2026-09-19": {
-      "minTemp": 9.5,
-      "maxTemp": 17.3,
+      "minTemp": 10.0,
+      "maxTemp": 17.8,
       "rainAmount": 1.5,
       "windSpeed": 19.1,
       "rainHours": [
@@ -13545,8 +13545,8 @@
       "weathercode": 3
     },
     "2026-09-20": {
-      "minTemp": 9.2,
-      "maxTemp": 15.6,
+      "minTemp": 9.7,
+      "maxTemp": 16.1,
       "rainAmount": 0.2,
       "windSpeed": 15.0,
       "rainHours": [
@@ -13556,24 +13556,24 @@
       "weathercode": 0
     },
     "2026-09-21": {
-      "minTemp": 6.7,
-      "maxTemp": 15.8,
+      "minTemp": 7.2,
+      "maxTemp": 16.3,
       "rainAmount": 0.0,
       "windSpeed": 16.1,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-09-22": {
-      "minTemp": 3.8,
-      "maxTemp": 14.6,
+      "minTemp": 4.3,
+      "maxTemp": 15.1,
       "rainAmount": 0.0,
       "windSpeed": 4.1,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-09-23": {
-      "minTemp": 5.2,
-      "maxTemp": 14.9,
+      "minTemp": 5.7,
+      "maxTemp": 15.4,
       "rainAmount": 3.4,
       "windSpeed": 5.3,
       "rainHours": [
@@ -13587,8 +13587,8 @@
       "weathercode": 3
     },
     "2026-09-24": {
-      "minTemp": 9.8,
-      "maxTemp": 14.8,
+      "minTemp": 10.3,
+      "maxTemp": 15.3,
       "rainAmount": 3.3,
       "windSpeed": 4.4,
       "rainHours": [
@@ -13602,8 +13602,8 @@
       "weathercode": 3
     },
     "2026-09-25": {
-      "minTemp": 8.8,
-      "maxTemp": 15.4,
+      "minTemp": 9.3,
+      "maxTemp": 15.9,
       "rainAmount": 0.1,
       "windSpeed": 3.9,
       "rainHours": [
@@ -13612,8 +13612,8 @@
       "weathercode": 3
     },
     "2026-09-26": {
-      "minTemp": 6.6,
-      "maxTemp": 13.4,
+      "minTemp": 7.1,
+      "maxTemp": 13.9,
       "rainAmount": 3.4,
       "windSpeed": 6.0,
       "rainHours": [
@@ -13634,16 +13634,16 @@
       "weathercode": 51
     },
     "2026-09-27": {
-      "minTemp": 5.1,
-      "maxTemp": 16.2,
+      "minTemp": 5.5,
+      "maxTemp": 16.6,
       "rainAmount": 0.0,
       "windSpeed": 8.4,
       "rainHours": [],
       "weathercode": 1
     },
     "2026-09-28": {
-      "minTemp": 9.2,
-      "maxTemp": 15.0,
+      "minTemp": 9.7,
+      "maxTemp": 15.5,
       "rainAmount": 4.9,
       "windSpeed": 13.0,
       "rainHours": [
@@ -13660,32 +13660,32 @@
       "weathercode": 3
     },
     "2026-09-29": {
-      "minTemp": 9.9,
-      "maxTemp": 16.3,
+      "minTemp": 10.4,
+      "maxTemp": 16.8,
       "rainAmount": 0.0,
       "windSpeed": 7.5,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-09-30": {
-      "minTemp": 8.9,
-      "maxTemp": 15.0,
+      "minTemp": 9.4,
+      "maxTemp": 15.5,
       "rainAmount": 0.0,
       "windSpeed": 9.3,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-10-01": {
-      "minTemp": 10.8,
-      "maxTemp": 17.8,
+      "minTemp": 11.3,
+      "maxTemp": 18.3,
       "rainAmount": 0.0,
       "windSpeed": 12.1,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-10-02": {
-      "minTemp": 9.2,
-      "maxTemp": 12.8,
+      "minTemp": 9.7,
+      "maxTemp": 13.3,
       "rainAmount": 2.4,
       "windSpeed": 7.5,
       "rainHours": [
@@ -13699,8 +13699,8 @@
       "weathercode": 3
     },
     "2026-10-03": {
-      "minTemp": 7.4,
-      "maxTemp": 16.1,
+      "minTemp": 7.9,
+      "maxTemp": 16.5,
       "rainAmount": 1.8,
       "windSpeed": 12.7,
       "rainHours": [
@@ -13717,8 +13717,8 @@
       "weathercode": 3
     },
     "2026-10-04": {
-      "minTemp": 5.5,
-      "maxTemp": 12.5,
+      "minTemp": 6.0,
+      "maxTemp": 12.9,
       "rainAmount": 1.6,
       "windSpeed": 9.8,
       "rainHours": [
@@ -13729,8 +13729,8 @@
       "weathercode": 3
     },
     "2026-10-05": {
-      "minTemp": 10.1,
-      "maxTemp": 15.8,
+      "minTemp": 10.5,
+      "maxTemp": 16.3,
       "rainAmount": 1.6,
       "windSpeed": 17.9,
       "rainHours": [
@@ -13744,16 +13744,16 @@
       "weathercode": 3
     },
     "2026-10-06": {
-      "minTemp": 6.3,
-      "maxTemp": 14.2,
+      "minTemp": 6.7,
+      "maxTemp": 14.7,
       "rainAmount": 0.0,
       "windSpeed": 17.1,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-10-07": {
-      "minTemp": 2.5,
-      "maxTemp": 12.6,
+      "minTemp": 3.0,
+      "maxTemp": 13.1,
       "rainAmount": 0.7,
       "windSpeed": 3.0,
       "rainHours": [
@@ -13764,8 +13764,8 @@
       "weathercode": 0
     },
     "2026-10-08": {
-      "minTemp": 2.2,
-      "maxTemp": 7.0,
+      "minTemp": 2.7,
+      "maxTemp": 7.4,
       "rainAmount": 64.9,
       "windSpeed": 18.6,
       "rainHours": [
@@ -13797,8 +13797,8 @@
       "weathercode": 63
     },
     "2026-10-09": {
-      "minTemp": 2.1,
-      "maxTemp": 9.2,
+      "minTemp": 2.6,
+      "maxTemp": 9.7,
       "rainAmount": 2.7,
       "windSpeed": 15.0,
       "rainHours": [
@@ -13810,8 +13810,8 @@
       "weathercode": 3
     },
     "2026-10-10": {
-      "minTemp": 2.0,
-      "maxTemp": 3.6,
+      "minTemp": 2.5,
+      "maxTemp": 4.1,
       "rainAmount": 11.8,
       "windSpeed": 13.4,
       "rainHours": [
@@ -13834,8 +13834,8 @@
       "weathercode": 3
     },
     "2026-10-11": {
-      "minTemp": 2.0,
-      "maxTemp": 4.4,
+      "minTemp": 2.5,
+      "maxTemp": 4.9,
       "rainAmount": 7.2,
       "windSpeed": 14.6,
       "rainHours": [
@@ -13858,16 +13858,16 @@
       "weathercode": 51
     },
     "2026-10-12": {
-      "minTemp": 1.1,
-      "maxTemp": 7.1,
+      "minTemp": 1.6,
+      "maxTemp": 7.5,
       "rainAmount": 0.0,
       "windSpeed": 8.6,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-10-13": {
-      "minTemp": 3.2,
-      "maxTemp": 6.2,
+      "minTemp": 3.7,
+      "maxTemp": 6.7,
       "rainAmount": 5.1,
       "windSpeed": 11.1,
       "rainHours": [
@@ -13881,8 +13881,8 @@
       "weathercode": 3
     },
     "2026-10-14": {
-      "minTemp": 3.0,
-      "maxTemp": 11.9,
+      "minTemp": 3.5,
+      "maxTemp": 12.4,
       "rainAmount": 8.3,
       "windSpeed": 7.7,
       "rainHours": [
@@ -13898,8 +13898,8 @@
       "weathercode": 0
     },
     "2026-10-15": {
-      "minTemp": 3.8,
-      "maxTemp": 13.5,
+      "minTemp": 4.2,
+      "maxTemp": 14.0,
       "rainAmount": 0.6,
       "windSpeed": 16.3,
       "rainHours": [
@@ -13912,8 +13912,8 @@
       "weathercode": 3
     },
     "2026-10-16": {
-      "minTemp": 3.8,
-      "maxTemp": 12.0,
+      "minTemp": 4.2,
+      "maxTemp": 12.4,
       "rainAmount": 1.6,
       "windSpeed": 6.3,
       "rainHours": [
@@ -13925,40 +13925,40 @@
       "weathercode": 3
     },
     "2026-10-17": {
-      "minTemp": 0.7,
-      "maxTemp": 8.9,
+      "minTemp": 1.2,
+      "maxTemp": 9.4,
       "rainAmount": 0.0,
       "windSpeed": 9.4,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-10-18": {
-      "minTemp": -1.8,
-      "maxTemp": 8.9,
+      "minTemp": -1.3,
+      "maxTemp": 9.4,
       "rainAmount": 0.0,
       "windSpeed": 3.1,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-10-19": {
-      "minTemp": -2.0,
-      "maxTemp": 7.7,
+      "minTemp": -1.5,
+      "maxTemp": 8.2,
       "rainAmount": 0.0,
       "windSpeed": 3.9,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-10-20": {
-      "minTemp": -0.7,
-      "maxTemp": 4.4,
+      "minTemp": -0.3,
+      "maxTemp": 4.9,
       "rainAmount": 0.0,
       "windSpeed": 4.1,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-10-21": {
-      "minTemp": 2.7,
-      "maxTemp": 9.9,
+      "minTemp": 3.2,
+      "maxTemp": 10.4,
       "rainAmount": 11.4,
       "windSpeed": 12.9,
       "rainHours": [
@@ -13984,8 +13984,8 @@
       "weathercode": 51
     },
     "2026-10-22": {
-      "minTemp": 8.0,
-      "maxTemp": 10.6,
+      "minTemp": 8.5,
+      "maxTemp": 11.1,
       "rainAmount": 11.1,
       "windSpeed": 13.5,
       "rainHours": [
@@ -14010,8 +14010,8 @@
       "weathercode": 53
     },
     "2026-10-23": {
-      "minTemp": 2.5,
-      "maxTemp": 8.4,
+      "minTemp": 3.0,
+      "maxTemp": 8.9,
       "rainAmount": 3.9,
       "windSpeed": 7.0,
       "rainHours": [
@@ -14032,8 +14032,8 @@
       "weathercode": 51
     },
     "2026-10-24": {
-      "minTemp": 2.6,
-      "maxTemp": 8.7,
+      "minTemp": 3.0,
+      "maxTemp": 9.2,
       "rainAmount": 3.5,
       "windSpeed": 12.7,
       "rainHours": [
@@ -14053,8 +14053,8 @@
       "weathercode": 3
     },
     "2026-10-25": {
-      "minTemp": 5.5,
-      "maxTemp": 8.2,
+      "minTemp": 6.0,
+      "maxTemp": 8.6,
       "rainAmount": 18.6,
       "windSpeed": 20.9,
       "rainHours": [
@@ -14083,8 +14083,8 @@
       "weathercode": 51
     },
     "2026-10-26": {
-      "minTemp": 6.0,
-      "maxTemp": 11.6,
+      "minTemp": 6.4,
+      "maxTemp": 12.1,
       "rainAmount": 4.1,
       "windSpeed": 14.6,
       "rainHours": [
@@ -14103,8 +14103,8 @@
       "weathercode": 0
     },
     "2026-10-27": {
-      "minTemp": 5.5,
-      "maxTemp": 10.7,
+      "minTemp": 6.0,
+      "maxTemp": 11.2,
       "rainAmount": 6.3,
       "windSpeed": 16.9,
       "rainHours": [
@@ -14130,8 +14130,8 @@
       "weathercode": 51
     },
     "2026-10-28": {
-      "minTemp": 5.9,
-      "maxTemp": 11.7,
+      "minTemp": 6.4,
+      "maxTemp": 12.2,
       "rainAmount": 0.1,
       "windSpeed": 14.4,
       "rainHours": [
@@ -14140,8 +14140,8 @@
       "weathercode": 0
     },
     "2026-10-29": {
-      "minTemp": 4.7,
-      "maxTemp": 11.2,
+      "minTemp": 5.2,
+      "maxTemp": 11.7,
       "rainAmount": 1.9,
       "windSpeed": 7.4,
       "rainHours": [
@@ -14154,24 +14154,24 @@
       "weathercode": 0
     },
     "2026-10-30": {
-      "minTemp": 1.6,
-      "maxTemp": 11.5,
+      "minTemp": 2.0,
+      "maxTemp": 12.0,
       "rainAmount": 0.0,
       "windSpeed": 4.6,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-10-31": {
-      "minTemp": -0.0,
-      "maxTemp": 5.5,
+      "minTemp": 0.5,
+      "maxTemp": 6.0,
       "rainAmount": 0.0,
       "windSpeed": 2.4,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-01": {
-      "minTemp": 4.4,
-      "maxTemp": 8.8,
+      "minTemp": 4.9,
+      "maxTemp": 9.2,
       "rainAmount": 0.8,
       "windSpeed": 8.3,
       "rainHours": [
@@ -14187,80 +14187,80 @@
       "weathercode": 3
     },
     "2026-11-02": {
-      "minTemp": -0.5,
-      "maxTemp": 7.4,
+      "minTemp": -0.0,
+      "maxTemp": 7.9,
       "rainAmount": 0.0,
       "windSpeed": 8.2,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-03": {
-      "minTemp": -1.5,
-      "maxTemp": 6.3,
+      "minTemp": -1.0,
+      "maxTemp": 6.7,
       "rainAmount": 0.0,
       "windSpeed": 5.3,
       "rainHours": [],
       "weathercode": 2
     },
     "2026-11-04": {
-      "minTemp": -2.8,
-      "maxTemp": 4.6,
+      "minTemp": -2.3,
+      "maxTemp": 5.1,
       "rainAmount": 0.0,
       "windSpeed": 2.8,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-05": {
-      "minTemp": -2.5,
-      "maxTemp": 5.6,
+      "minTemp": -2.0,
+      "maxTemp": 6.1,
       "rainAmount": 0.0,
       "windSpeed": 7.1,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-06": {
-      "minTemp": -4.7,
-      "maxTemp": 2.0,
+      "minTemp": -4.2,
+      "maxTemp": 2.4,
       "rainAmount": 0.0,
       "windSpeed": 2.8,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-07": {
-      "minTemp": -4.1,
-      "maxTemp": 0.3,
+      "minTemp": -3.6,
+      "maxTemp": 0.8,
       "rainAmount": 0.0,
       "windSpeed": 3.0,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-08": {
-      "minTemp": -5.7,
-      "maxTemp": 0.0,
+      "minTemp": -5.2,
+      "maxTemp": 0.5,
       "rainAmount": 0.0,
       "windSpeed": 1.3,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-09": {
-      "minTemp": -0.2,
-      "maxTemp": 2.1,
+      "minTemp": 0.3,
+      "maxTemp": 2.6,
       "rainAmount": 0.0,
       "windSpeed": 1.9,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-10": {
-      "minTemp": -2.7,
-      "maxTemp": 0.9,
+      "minTemp": -2.2,
+      "maxTemp": 1.3,
       "rainAmount": 0.0,
       "windSpeed": 3.9,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-11": {
-      "minTemp": -2.7,
-      "maxTemp": 0.6,
+      "minTemp": -2.2,
+      "maxTemp": 1.0,
       "rainAmount": 0.9,
       "windSpeed": 1.9,
       "rainHours": [
@@ -14272,8 +14272,8 @@
       "weathercode": 3
     },
     "2026-11-12": {
-      "minTemp": -0.4,
-      "maxTemp": 1.1,
+      "minTemp": 0.1,
+      "maxTemp": 1.6,
       "rainAmount": 8.5,
       "windSpeed": 6.6,
       "rainHours": [
@@ -14293,8 +14293,8 @@
       "weathercode": 3
     },
     "2026-11-13": {
-      "minTemp": -2.2,
-      "maxTemp": 1.3,
+      "minTemp": -1.7,
+      "maxTemp": 1.8,
       "rainAmount": 2.1,
       "windSpeed": 16.5,
       "rainHours": [
@@ -14313,16 +14313,16 @@
       "weathercode": 71
     },
     "2026-11-14": {
-      "minTemp": -5.9,
-      "maxTemp": 2.9,
+      "minTemp": -5.4,
+      "maxTemp": 3.3,
       "rainAmount": 0.0,
       "windSpeed": 8.6,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-15": {
-      "minTemp": 2.1,
-      "maxTemp": 6.0,
+      "minTemp": 2.6,
+      "maxTemp": 6.4,
       "rainAmount": 0.5,
       "windSpeed": 17.8,
       "rainHours": [
@@ -14333,8 +14333,8 @@
       "weathercode": 3
     },
     "2026-11-16": {
-      "minTemp": -1.6,
-      "maxTemp": 3.3,
+      "minTemp": -1.1,
+      "maxTemp": 3.7,
       "rainAmount": 0.4,
       "windSpeed": 6.9,
       "rainHours": [
@@ -14346,32 +14346,32 @@
       "weathercode": 3
     },
     "2026-11-17": {
-      "minTemp": -4.5,
-      "maxTemp": 0.1,
+      "minTemp": -4.0,
+      "maxTemp": 0.6,
       "rainAmount": 0.0,
       "windSpeed": 8.9,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-18": {
-      "minTemp": -6.3,
-      "maxTemp": -1.2,
+      "minTemp": -5.8,
+      "maxTemp": -0.7,
       "rainAmount": 0.0,
       "windSpeed": 9.7,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-19": {
-      "minTemp": -5.4,
-      "maxTemp": -1.1,
+      "minTemp": -4.9,
+      "maxTemp": -0.7,
       "rainAmount": 0.0,
       "windSpeed": 8.4,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-20": {
-      "minTemp": -2.0,
-      "maxTemp": 1.3,
+      "minTemp": -1.5,
+      "maxTemp": 1.7,
       "rainAmount": 2.4,
       "windSpeed": 12.4,
       "rainHours": [
@@ -14388,8 +14388,8 @@
       "weathercode": 2
     },
     "2026-11-21": {
-      "minTemp": -2.4,
-      "maxTemp": 2.2,
+      "minTemp": -1.9,
+      "maxTemp": 2.7,
       "rainAmount": 0.1,
       "windSpeed": 15.5,
       "rainHours": [
@@ -14398,64 +14398,64 @@
       "weathercode": 3
     },
     "2026-11-22": {
-      "minTemp": -2.7,
-      "maxTemp": 1.3,
+      "minTemp": -2.2,
+      "maxTemp": 1.7,
       "rainAmount": 0.0,
       "windSpeed": 17.5,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-23": {
-      "minTemp": -7.5,
-      "maxTemp": -1.5,
+      "minTemp": -7.0,
+      "maxTemp": -1.0,
       "rainAmount": 0.0,
       "windSpeed": 14.9,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-24": {
-      "minTemp": -8.1,
-      "maxTemp": -2.5,
+      "minTemp": -7.6,
+      "maxTemp": -2.0,
       "rainAmount": 0.0,
       "windSpeed": 9.0,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-25": {
-      "minTemp": -9.7,
-      "maxTemp": -2.0,
+      "minTemp": -9.2,
+      "maxTemp": -1.6,
       "rainAmount": 0.0,
       "windSpeed": 7.4,
       "rainHours": [],
       "weathercode": 2
     },
     "2026-11-26": {
-      "minTemp": -12.6,
-      "maxTemp": -4.1,
+      "minTemp": -12.1,
+      "maxTemp": -3.6,
       "rainAmount": 0.0,
       "windSpeed": 5.8,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-11-27": {
-      "minTemp": -6.6,
-      "maxTemp": -4.1,
+      "minTemp": -6.2,
+      "maxTemp": -3.6,
       "rainAmount": 0.0,
       "windSpeed": 3.5,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-28": {
-      "minTemp": -5.9,
-      "maxTemp": -2.5,
+      "minTemp": -5.4,
+      "maxTemp": -2.0,
       "rainAmount": 0.0,
       "windSpeed": 5.5,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-11-29": {
-      "minTemp": -5.7,
-      "maxTemp": -1.3,
+      "minTemp": -5.2,
+      "maxTemp": -0.8,
       "rainAmount": 0.7,
       "windSpeed": 10.6,
       "rainHours": [
@@ -14467,8 +14467,8 @@
       "weathercode": 3
     },
     "2026-11-30": {
-      "minTemp": -1.6,
-      "maxTemp": 2.5,
+      "minTemp": -1.1,
+      "maxTemp": 3.0,
       "rainAmount": 2.7,
       "windSpeed": 11.1,
       "rainHours": [
@@ -14484,8 +14484,8 @@
       "weathercode": 3
     },
     "2026-12-01": {
-      "minTemp": 2.0,
-      "maxTemp": 6.3,
+      "minTemp": 2.5,
+      "maxTemp": 6.8,
       "rainAmount": 1.8,
       "windSpeed": 14.7,
       "rainHours": [
@@ -14503,8 +14503,8 @@
       "weathercode": 3
     },
     "2026-12-02": {
-      "minTemp": -0.3,
-      "maxTemp": 6.5,
+      "minTemp": 0.2,
+      "maxTemp": 6.9,
       "rainAmount": 1.2,
       "windSpeed": 11.7,
       "rainHours": [
@@ -14521,24 +14521,24 @@
       "weathercode": 3
     },
     "2026-12-03": {
-      "minTemp": -1.4,
-      "maxTemp": 2.1,
+      "minTemp": -0.9,
+      "maxTemp": 2.5,
       "rainAmount": 0.0,
       "windSpeed": 6.7,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-12-04": {
-      "minTemp": -5.0,
-      "maxTemp": 1.2,
+      "minTemp": -4.5,
+      "maxTemp": 1.7,
       "rainAmount": 0.0,
       "windSpeed": 1.0,
       "rainHours": [],
       "weathercode": 3
     },
     "2026-12-05": {
-      "minTemp": -5.0,
-      "maxTemp": 4.5,
+      "minTemp": -4.5,
+      "maxTemp": 4.9,
       "rainAmount": 0.2,
       "windSpeed": 7.6,
       "rainHours": [
@@ -14547,8 +14547,8 @@
       "weathercode": 3
     },
     "2026-12-06": {
-      "minTemp": -4.0,
-      "maxTemp": 4.2,
+      "minTemp": -3.5,
+      "maxTemp": 4.6,
       "rainAmount": 0.6,
       "windSpeed": 4.1,
       "rainHours": [
@@ -14558,24 +14558,24 @@
       "weathercode": 0
     },
     "2026-12-07": {
-      "minTemp": -4.6,
-      "maxTemp": -0.1,
+      "minTemp": -4.1,
+      "maxTemp": 0.3,
       "rainAmount": 0.0,
       "windSpeed": 6.1,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-12-08": {
-      "minTemp": -7.0,
-      "maxTemp": 1.6,
+      "minTemp": -6.5,
+      "maxTemp": 2.0,
       "rainAmount": 0.0,
       "windSpeed": 12.3,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-12-09": {
-      "minTemp": -8.8,
-      "maxTemp": -0.8,
+      "minTemp": -8.4,
+      "maxTemp": -0.3,
       "rainAmount": 2.2,
       "windSpeed": 5.1,
       "rainHours": [
@@ -14586,8 +14586,8 @@
       "weathercode": 3
     },
     "2026-12-10": {
-      "minTemp": -12.2,
-      "maxTemp": -0.8,
+      "minTemp": -11.7,
+      "maxTemp": -0.3,
       "rainAmount": 1.3,
       "windSpeed": 5.6,
       "rainHours": [
@@ -14598,32 +14598,32 @@
       "weathercode": 0
     },
     "2026-12-11": {
-      "minTemp": -13.8,
-      "maxTemp": -2.8,
+      "minTemp": -13.3,
+      "maxTemp": -2.3,
       "rainAmount": 0.0,
       "windSpeed": 10.5,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-12-12": {
-      "minTemp": -11.6,
-      "maxTemp": -6.6,
+      "minTemp": -11.1,
+      "maxTemp": -6.2,
       "rainAmount": 0.0,
       "windSpeed": 8.5,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-12-13": {
-      "minTemp": -13.8,
-      "maxTemp": -8.4,
+      "minTemp": -13.3,
+      "maxTemp": -7.9,
       "rainAmount": 0.0,
       "windSpeed": 6.5,
       "rainHours": [],
       "weathercode": 0
     },
     "2026-12-14": {
-      "minTemp": -9.1,
-      "maxTemp": -3.9,
+      "minTemp": -8.6,
+      "maxTemp": -3.4,
       "rainAmount": 2.4,
       "windSpeed": 3.9,
       "rainHours": [
@@ -14636,8 +14636,8 @@
       "weathercode": 3
     },
     "2026-12-15": {
-      "minTemp": -3.9,
-      "maxTemp": 1.3,
+      "minTemp": -3.4,
+      "maxTemp": 1.8,
       "rainAmount": 3.4,
       "windSpeed": 8.2,
       "rainHours": [
@@ -14653,11 +14653,12 @@
       "weathercode": 3
     },
     "2026-12-16": {
-      "minTemp": -2.1,
-      "maxTemp": 2.5,
-      "rainAmount": 5.8,
-      "windSpeed": 5.3,
+      "minTemp": -2.7,
+      "maxTemp": 3.3,
+      "rainAmount": 6.9,
+      "windSpeed": 4.9,
       "rainHours": [
+        "03:00",
         "04:00",
         "05:00",
         "06:00",
@@ -14676,23 +14677,23 @@
     "dmi_seamless": {
       "samples": 273,
       "actual_days": 93,
-      "temp_error": 1.1,
-      "min_temp_error": 1.28,
-      "max_temp_error": 0.93,
-      "min_temp_bias": 0.49,
-      "max_temp_bias": 0.41,
+      "temp_error": 1.04,
+      "min_temp_error": 1.22,
+      "max_temp_error": 0.85,
+      "min_temp_bias": 0.01,
+      "max_temp_bias": -0.06,
       "rain_error": 1.12,
       "wind_error": 2.45,
       "wind_bias": -2.09,
-      "rain_bias": -0.21,
+      "rain_bias": -0.22,
       "rain_timing_score": 81.4,
       "rain_avg_deviation": 0.7,
-      "rain_precision": 31.5,
-      "rain_recall": 76.0,
-      "rain_f1": 44.5,
-      "rain_hits": 317,
+      "rain_precision": 31.6,
+      "rain_recall": 76.1,
+      "rain_f1": 44.7,
+      "rain_hits": 318,
       "rain_predicted_hours": 1006,
-      "rain_actual_hours": 417,
+      "rain_actual_hours": 418,
       "weather_hits": 199,
       "weather_total": 267,
       "weather_accuracy": 74.5,
@@ -14701,48 +14702,48 @@
     "icon_eu": {
       "samples": 273,
       "actual_days": 93,
-      "temp_error": 1.07,
-      "min_temp_error": 1.32,
-      "max_temp_error": 0.82,
-      "min_temp_bias": 0.46,
-      "max_temp_bias": -0.01,
-      "rain_error": 1.26,
-      "wind_error": 2.33,
-      "wind_bias": -2.21,
-      "rain_bias": -0.21,
+      "temp_error": 1.11,
+      "min_temp_error": 1.28,
+      "max_temp_error": 0.94,
+      "min_temp_bias": -0.02,
+      "max_temp_bias": -0.49,
+      "rain_error": 1.28,
+      "wind_error": 2.32,
+      "wind_bias": -2.2,
+      "rain_bias": -0.23,
       "rain_timing_score": 77.9,
       "rain_avg_deviation": 0.4,
-      "rain_precision": 30.3,
+      "rain_precision": 30.4,
       "rain_recall": 71.5,
-      "rain_f1": 42.6,
-      "rain_hits": 298,
+      "rain_f1": 42.7,
+      "rain_hits": 299,
       "rain_predicted_hours": 985,
-      "rain_actual_hours": 417,
+      "rain_actual_hours": 418,
       "weather_hits": 141,
       "weather_total": 267,
       "weather_accuracy": 52.8,
-      "score": 85.4
+      "score": 85.3
     },
     "smhi": {
       "samples": 273,
       "actual_days": 93,
-      "temp_error": 1.08,
-      "min_temp_error": 1.33,
-      "max_temp_error": 0.83,
-      "min_temp_bias": -0.06,
-      "max_temp_bias": 0.02,
+      "temp_error": 1.13,
+      "min_temp_error": 1.38,
+      "max_temp_error": 0.87,
+      "min_temp_bias": -0.53,
+      "max_temp_bias": -0.45,
       "rain_error": 1.09,
       "wind_error": 2.62,
-      "wind_bias": -2.27,
-      "rain_bias": -0.37,
-      "rain_timing_score": 76.4,
-      "rain_avg_deviation": 0.0,
-      "rain_precision": 28.6,
-      "rain_recall": 68.3,
-      "rain_f1": 40.3,
-      "rain_hits": 285,
+      "wind_bias": -2.26,
+      "rain_bias": -0.38,
+      "rain_timing_score": 76.5,
+      "rain_avg_deviation": -0.0,
+      "rain_precision": 28.7,
+      "rain_recall": 68.4,
+      "rain_f1": 40.4,
+      "rain_hits": 286,
       "rain_predicted_hours": 998,
-      "rain_actual_hours": 417,
+      "rain_actual_hours": 418,
       "weather_hits": 179,
       "weather_total": 267,
       "weather_accuracy": 67.0,
@@ -14751,27 +14752,27 @@
     "yr": {
       "samples": 273,
       "actual_days": 93,
-      "temp_error": 1.23,
-      "min_temp_error": 1.47,
-      "max_temp_error": 0.99,
-      "min_temp_bias": 0.84,
-      "max_temp_bias": 0.35,
-      "rain_error": 1.22,
-      "wind_error": 2.66,
+      "temp_error": 1.11,
+      "min_temp_error": 1.32,
+      "max_temp_error": 0.91,
+      "min_temp_bias": 0.37,
+      "max_temp_bias": -0.13,
+      "rain_error": 1.21,
+      "wind_error": 2.67,
       "wind_bias": -2.36,
-      "rain_bias": -0.61,
+      "rain_bias": -0.62,
       "rain_timing_score": 68.9,
-      "rain_avg_deviation": 1.7,
-      "rain_precision": 37.0,
-      "rain_recall": 56.1,
-      "rain_f1": 44.6,
-      "rain_hits": 234,
+      "rain_avg_deviation": 1.6,
+      "rain_precision": 37.1,
+      "rain_recall": 56.2,
+      "rain_f1": 44.7,
+      "rain_hits": 235,
       "rain_predicted_hours": 633,
-      "rain_actual_hours": 417,
+      "rain_actual_hours": 418,
       "weather_hits": 190,
       "weather_total": 267,
       "weather_accuracy": 71.2,
-      "score": 80.8
+      "score": 80.9
     }
   }
 }
