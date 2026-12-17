@@ -4563,6 +4563,63 @@
         "rainHours": [],
         "weathercode": 45
       }
+    },
+    "2026-12-18": {
+      "smhi": {
+        "minTemp": -0.0,
+        "maxTemp": 1.9,
+        "rainAmount": 2.0,
+        "windSpeed": 9.9,
+        "rainHours": [
+          "18:00",
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00",
+          "23:00"
+        ],
+        "weathercode": 3
+      },
+      "yr": {
+        "minTemp": 0.1,
+        "maxTemp": 2.2,
+        "rainAmount": 2.0,
+        "windSpeed": 9.2,
+        "rainHours": [
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00",
+          "23:00"
+        ],
+        "weathercode": 45
+      },
+      "dmi_seamless": {
+        "minTemp": 0.0,
+        "maxTemp": 2.3,
+        "rainAmount": 1.5,
+        "windSpeed": 9.6,
+        "rainHours": [
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00",
+          "23:00"
+        ],
+        "weathercode": 3
+      },
+      "icon_eu": {
+        "minTemp": -0.2,
+        "maxTemp": 1.6,
+        "rainAmount": 2.4,
+        "windSpeed": 8.2,
+        "rainHours": [
+          "21:00",
+          "22:00",
+          "23:00"
+        ],
+        "weathercode": 3
+      }
     }
   },
   "day2": {
@@ -9184,6 +9241,99 @@
         ],
         "weathercode": 3
       }
+    },
+    "2026-12-19": {
+      "smhi": {
+        "minTemp": 1.9,
+        "maxTemp": 3.2,
+        "rainAmount": 6.2,
+        "windSpeed": 8.4,
+        "rainHours": [
+          "00:00",
+          "01:00",
+          "02:00",
+          "03:00",
+          "04:00",
+          "05:00",
+          "06:00",
+          "07:00",
+          "08:00",
+          "12:00",
+          "13:00",
+          "14:00"
+        ],
+        "weathercode": 3
+      },
+      "yr": {
+        "minTemp": 1.9,
+        "maxTemp": 3.2,
+        "rainAmount": 5.0,
+        "windSpeed": 8.3,
+        "rainHours": [
+          "00:00",
+          "01:00",
+          "02:00",
+          "03:00",
+          "04:00",
+          "05:00",
+          "06:00"
+        ],
+        "weathercode": 3
+      },
+      "dmi_seamless": {
+        "minTemp": 1.9,
+        "maxTemp": 3.0,
+        "rainAmount": 3.9,
+        "windSpeed": 5.8,
+        "rainHours": [
+          "00:00",
+          "01:00",
+          "02:00",
+          "03:00",
+          "04:00",
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "17:00",
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00",
+          "23:00"
+        ],
+        "weathercode": 51
+      },
+      "icon_eu": {
+        "minTemp": 1.7,
+        "maxTemp": 3.1,
+        "rainAmount": 7.6,
+        "windSpeed": 7.1,
+        "rainHours": [
+          "00:00",
+          "01:00",
+          "02:00",
+          "03:00",
+          "04:00",
+          "05:00",
+          "06:00",
+          "10:00",
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00",
+          "23:00"
+        ],
+        "weathercode": 53
+      }
     }
   },
   "day3": {
@@ -13620,6 +13770,71 @@
           "08:00",
           "18:00",
           "21:00"
+        ],
+        "weathercode": 3
+      }
+    },
+    "2026-12-20": {
+      "smhi": {
+        "minTemp": 0.8,
+        "maxTemp": 1.9,
+        "rainAmount": 1.2,
+        "windSpeed": 5.1,
+        "rainHours": [
+          "10:00",
+          "11:00",
+          "12:00",
+          "15:00",
+          "18:00"
+        ],
+        "weathercode": 3
+      },
+      "yr": {
+        "minTemp": 1.1,
+        "maxTemp": 2.1,
+        "rainAmount": 3.5,
+        "windSpeed": 4.3,
+        "rainHours": [
+          "12:00",
+          "18:00"
+        ],
+        "weathercode": 3
+      },
+      "dmi_seamless": {
+        "minTemp": 1.0,
+        "maxTemp": 2.1,
+        "rainAmount": 1.9,
+        "windSpeed": 5.7,
+        "rainHours": [
+          "00:00",
+          "01:00",
+          "02:00",
+          "10:00",
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "18:00",
+          "19:00",
+          "23:00"
+        ],
+        "weathercode": 51
+      },
+      "icon_eu": {
+        "minTemp": 0.3,
+        "maxTemp": 1.8,
+        "rainAmount": 3.4,
+        "windSpeed": 3.2,
+        "rainHours": [
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "19:00",
+          "20:00",
+          "22:00"
         ],
         "weathercode": 3
       }
