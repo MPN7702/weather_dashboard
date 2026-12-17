@@ -14841,10 +14841,10 @@
       "weathercode": 3
     },
     "2026-12-17": {
-      "minTemp": -0.8,
-      "maxTemp": 1.3,
+      "minTemp": -0.9,
+      "maxTemp": 1.0,
       "rainAmount": 0.5,
-      "windSpeed": 1.9,
+      "windSpeed": 1.8,
       "rainHours": [
         "00:00",
         "01:00"
@@ -14881,7 +14881,7 @@
     "icon_eu": {
       "samples": 276,
       "actual_days": 94,
-      "temp_error": 1.11,
+      "temp_error": 1.1,
       "min_temp_error": 1.27,
       "max_temp_error": 0.94,
       "min_temp_bias": -0.02,
@@ -14908,7 +14908,7 @@
       "actual_days": 94,
       "temp_error": 1.13,
       "min_temp_error": 1.38,
-      "max_temp_error": 0.89,
+      "max_temp_error": 0.88,
       "min_temp_bias": -0.54,
       "max_temp_bias": -0.44,
       "rain_error": 1.1,
@@ -14935,7 +14935,7 @@
       "min_temp_error": 1.31,
       "max_temp_error": 0.91,
       "min_temp_bias": 0.36,
-      "max_temp_bias": -0.12,
+      "max_temp_bias": -0.11,
       "rain_error": 1.22,
       "wind_error": 2.69,
       "wind_bias": -2.28,
