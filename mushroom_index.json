@@ -108,19 +108,19 @@
     "temp14": -1.7
   },
   "Kil": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 24.9,
     "temp14": -2.0
   },
   "Filipstad": {
-    "score": 35,
+    "score": 31,
     "season_closed": true,
     "rain14": 25.0,
     "temp14": -1.7
   },
   "Storfors": {
-    "score": 35,
+    "score": 23,
     "season_closed": true,
     "rain14": 25.7,
     "temp14": -1.7
@@ -132,13 +132,13 @@
     "temp14": -0.7
   },
   "Lesjöfors": {
-    "score": 15,
+    "score": 12,
     "season_closed": true,
     "rain14": 19.4,
     "temp14": -2.7
   },
   "Nykroppa": {
-    "score": 35,
+    "score": 23,
     "season_closed": true,
     "rain14": 25.0,
     "temp14": -1.8
@@ -162,13 +162,13 @@
     "temp14": -0.4
   },
   "Arvika": {
-    "score": 16,
+    "score": 20,
     "season_closed": true,
     "rain14": 17.8,
     "temp14": -1.3
   },
   "Charlottenberg": {
-    "score": 15,
+    "score": 20,
     "season_closed": true,
     "rain14": 18.8,
     "temp14": -2.8
