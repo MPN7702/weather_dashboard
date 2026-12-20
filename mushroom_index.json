@@ -1,6 +1,6 @@
 {
   "Sysslebäck": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 33.3,
     "temp14": -4.5
@@ -12,13 +12,13 @@
     "temp14": -4.3
   },
   "Likenäs": {
-    "score": 35,
+    "score": 26,
     "season_closed": true,
     "rain14": 29.1,
     "temp14": -4.5
   },
   "Branäs": {
-    "score": 35,
+    "score": 26,
     "season_closed": true,
     "rain14": 29.1,
     "temp14": -4.5
@@ -30,13 +30,13 @@
     "temp14": -2.9
   },
   "Ambjörby": {
-    "score": 35,
+    "score": 26,
     "season_closed": true,
     "rain14": 29.5,
     "temp14": -4.6
   },
   "Vitsand": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 33.0,
     "temp14": -4.2
@@ -66,7 +66,7 @@
     "temp14": -2.9
   },
   "Bograngen": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 32.7,
     "temp14": -4.2
@@ -114,13 +114,13 @@
     "temp14": -1.9
   },
   "Filipstad": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 27.6,
     "temp14": -1.7
   },
   "Storfors": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 28.6,
     "temp14": -1.7
@@ -138,7 +138,7 @@
     "temp14": -2.7
   },
   "Nykroppa": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 27.6,
     "temp14": -1.8
