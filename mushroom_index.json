@@ -24,7 +24,7 @@
     "temp14": -4.3
   },
   "Stöllet": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 29.5,
     "temp14": -2.6
@@ -42,7 +42,7 @@
     "temp14": -4.0
   },
   "Torsby": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 31.6,
     "temp14": -2.8
@@ -60,7 +60,7 @@
     "temp14": -4.0
   },
   "Lekvattnet": {
-    "score": 13,
+    "score": 35,
     "season_closed": true,
     "rain14": 29.3,
     "temp14": -2.8
@@ -72,19 +72,19 @@
     "temp14": -3.9
   },
   "Sunne": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 31.7,
     "temp14": -1.8
   },
   "Munkfors": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 29.8,
     "temp14": -2.2
   },
   "Hagfors": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 26.3,
     "temp14": -2.4
@@ -96,7 +96,7 @@
     "temp14": -2.7
   },
   "Råda": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 27.5,
     "temp14": -2.7
@@ -132,13 +132,13 @@
     "temp14": -0.6
   },
   "Lesjöfors": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 30.1,
     "temp14": -2.6
   },
   "Nykroppa": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 30.2,
     "temp14": -1.7
@@ -168,7 +168,7 @@
     "temp14": -1.2
   },
   "Charlottenberg": {
-    "score": 13,
+    "score": 35,
     "season_closed": true,
     "rain14": 32.1,
     "temp14": -2.5
