@@ -30,13 +30,13 @@
     "temp14": -2.6
   },
   "Ambjörby": {
-    "score": 13,
+    "score": 26,
     "season_closed": true,
     "rain14": 32.2,
     "temp14": -4.4
   },
   "Vitsand": {
-    "score": 13,
+    "score": 35,
     "season_closed": true,
     "rain14": 36.5,
     "temp14": -4.0
@@ -48,13 +48,13 @@
     "temp14": -2.8
   },
   "Östmark": {
-    "score": 13,
+    "score": 35,
     "season_closed": true,
     "rain14": 31.7,
     "temp14": -4.0
   },
   "Värnäs": {
-    "score": 13,
+    "score": 35,
     "season_closed": true,
     "rain14": 32.2,
     "temp14": -4.0
@@ -66,7 +66,7 @@
     "temp14": -2.8
   },
   "Bograngen": {
-    "score": 13,
+    "score": 35,
     "season_closed": true,
     "rain14": 36.5,
     "temp14": -3.9
@@ -90,7 +90,7 @@
     "temp14": -2.4
   },
   "Ekshärad": {
-    "score": 26,
+    "score": 35,
     "season_closed": true,
     "rain14": 26.9,
     "temp14": -2.7
