@@ -4829,6 +4829,42 @@
         "rainHours": [],
         "weathercode": 45
       }
+    },
+    "2026-12-22": {
+      "smhi": {
+        "minTemp": 0.7,
+        "maxTemp": 1.8,
+        "rainAmount": 0.0,
+        "windSpeed": 5.5,
+        "rainHours": [],
+        "weathercode": 45
+      },
+      "yr": {
+        "minTemp": 0.7,
+        "maxTemp": 2.3,
+        "rainAmount": 0.0,
+        "windSpeed": 5.0,
+        "rainHours": [],
+        "weathercode": 45
+      },
+      "dmi_seamless": {
+        "minTemp": 0.8,
+        "maxTemp": 1.8,
+        "rainAmount": 0.0,
+        "windSpeed": 5.1,
+        "rainHours": [],
+        "weathercode": 3
+      },
+      "icon_eu": {
+        "minTemp": 0.8,
+        "maxTemp": 2.2,
+        "rainAmount": 0.1,
+        "windSpeed": 6.1,
+        "rainHours": [
+          "20:00"
+        ],
+        "weathercode": 3
+      }
     }
   },
   "day2": {
@@ -9714,6 +9750,75 @@
         ],
         "weathercode": 3
       }
+    },
+    "2026-12-23": {
+      "smhi": {
+        "minTemp": 1.5,
+        "maxTemp": 2.3,
+        "rainAmount": 0.7,
+        "windSpeed": 11.1,
+        "rainHours": [
+          "16:00",
+          "17:00",
+          "18:00",
+          "19:00",
+          "20:00"
+        ],
+        "weathercode": 45
+      },
+      "yr": {
+        "minTemp": 1.7,
+        "maxTemp": 2.4,
+        "rainAmount": 1.1,
+        "windSpeed": 10.7,
+        "rainHours": [
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "18:00"
+        ],
+        "weathercode": 3
+      },
+      "dmi_seamless": {
+        "minTemp": 1.3,
+        "maxTemp": 2.0,
+        "rainAmount": 0.9,
+        "windSpeed": 9.3,
+        "rainHours": [
+          "00:00",
+          "01:00",
+          "02:00",
+          "03:00",
+          "04:00",
+          "15:00",
+          "17:00",
+          "21:00"
+        ],
+        "weathercode": 3
+      },
+      "icon_eu": {
+        "minTemp": 1.4,
+        "maxTemp": 2.7,
+        "rainAmount": 1.9,
+        "windSpeed": 9.1,
+        "rainHours": [
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "17:00",
+          "18:00",
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "weathercode": 3
+      }
     }
   },
   "day3": {
@@ -14355,6 +14460,50 @@
         "rainHours": [],
         "weathercode": 3
       }
+    },
+    "2026-12-24": {
+      "smhi": {
+        "minTemp": 1.0,
+        "maxTemp": 1.8,
+        "rainAmount": 0.2,
+        "windSpeed": 3.6,
+        "rainHours": [
+          "01:00",
+          "02:00"
+        ],
+        "weathercode": 3
+      },
+      "yr": {
+        "minTemp": 1.6,
+        "maxTemp": 2.1,
+        "rainAmount": 0.0,
+        "windSpeed": 6.6,
+        "rainHours": [],
+        "weathercode": 45
+      },
+      "dmi_seamless": {
+        "minTemp": 0.9,
+        "maxTemp": 1.8,
+        "rainAmount": 0.2,
+        "windSpeed": 5.5,
+        "rainHours": [
+          "00:00",
+          "03:00"
+        ],
+        "weathercode": 3
+      },
+      "icon_eu": {
+        "minTemp": 2.0,
+        "maxTemp": 3.3,
+        "rainAmount": 0.4,
+        "windSpeed": 8.8,
+        "rainHours": [
+          "16:00",
+          "17:00",
+          "23:00"
+        ],
+        "weathercode": 3
+      }
     }
   },
   "actual": {
@@ -15644,111 +15793,124 @@
       "minTemp": 0.2,
       "maxTemp": 1.5,
       "rainAmount": 0.0,
-      "windSpeed": 2.8,
+      "windSpeed": 2.7,
       "rainHours": [],
+      "weathercode": 3
+    },
+    "2026-12-22": {
+      "minTemp": 1.0,
+      "maxTemp": 1.8,
+      "rainAmount": 0.5,
+      "windSpeed": 5.2,
+      "rainHours": [
+        "05:00",
+        "06:00",
+        "16:00",
+        "17:00"
+      ],
       "weathercode": 3
     }
   },
   "model_stats": {
     "dmi_seamless": {
-      "samples": 288,
-      "actual_days": 98,
-      "temp_error": 1.02,
-      "min_temp_error": 1.19,
-      "max_temp_error": 0.84,
-      "min_temp_bias": 0.0,
+      "samples": 291,
+      "actual_days": 99,
+      "temp_error": 1.01,
+      "min_temp_error": 1.2,
+      "max_temp_error": 0.83,
+      "min_temp_bias": -0.02,
       "max_temp_bias": -0.06,
       "rain_error": 1.17,
-      "wind_error": 2.44,
-      "wind_bias": -1.99,
-      "rain_bias": -0.24,
-      "rain_timing_score": 80.4,
+      "wind_error": 2.42,
+      "wind_bias": -1.97,
+      "rain_bias": -0.25,
+      "rain_timing_score": 79.6,
       "rain_avg_deviation": 0.6,
       "rain_precision": 31.3,
-      "rain_recall": 77.1,
-      "rain_f1": 44.5,
+      "rain_recall": 76.4,
+      "rain_f1": 44.4,
       "rain_hits": 347,
-      "rain_predicted_hours": 1108,
-      "rain_actual_hours": 450,
-      "weather_hits": 210,
-      "weather_total": 282,
-      "weather_accuracy": 74.5,
-      "score": 86.8
+      "rain_predicted_hours": 1110,
+      "rain_actual_hours": 454,
+      "weather_hits": 213,
+      "weather_total": 285,
+      "weather_accuracy": 74.7,
+      "score": 86.5
     },
     "icon_eu": {
-      "samples": 288,
-      "actual_days": 98,
-      "temp_error": 1.08,
-      "min_temp_error": 1.24,
-      "max_temp_error": 0.92,
+      "samples": 291,
+      "actual_days": 99,
+      "temp_error": 1.07,
+      "min_temp_error": 1.23,
+      "max_temp_error": 0.91,
       "min_temp_bias": -0.02,
-      "max_temp_bias": -0.48,
-      "rain_error": 1.25,
-      "wind_error": 2.3,
-      "wind_bias": -2.17,
+      "max_temp_bias": -0.47,
+      "rain_error": 1.24,
+      "wind_error": 2.29,
+      "wind_bias": -2.14,
       "rain_bias": -0.24,
-      "rain_timing_score": 77.3,
-      "rain_avg_deviation": -0.5,
-      "rain_precision": 29.9,
-      "rain_recall": 71.8,
-      "rain_f1": 42.2,
+      "rain_timing_score": 76.6,
+      "rain_avg_deviation": -0.6,
+      "rain_precision": 29.7,
+      "rain_recall": 71.1,
+      "rain_f1": 41.9,
       "rain_hits": 323,
-      "rain_predicted_hours": 1080,
-      "rain_actual_hours": 450,
-      "weather_hits": 147,
-      "weather_total": 282,
-      "weather_accuracy": 52.1,
-      "score": 85.1
+      "rain_predicted_hours": 1089,
+      "rain_actual_hours": 454,
+      "weather_hits": 150,
+      "weather_total": 285,
+      "weather_accuracy": 52.6,
+      "score": 84.8
     },
     "smhi": {
-      "samples": 288,
-      "actual_days": 98,
+      "samples": 291,
+      "actual_days": 99,
       "temp_error": 1.11,
-      "min_temp_error": 1.35,
-      "max_temp_error": 0.88,
+      "min_temp_error": 1.34,
+      "max_temp_error": 0.87,
       "min_temp_bias": -0.53,
       "max_temp_bias": -0.45,
-      "rain_error": 1.12,
-      "wind_error": 2.62,
-      "wind_bias": -2.17,
+      "rain_error": 1.11,
+      "wind_error": 2.61,
+      "wind_bias": -2.16,
       "rain_bias": -0.39,
-      "rain_timing_score": 75.6,
+      "rain_timing_score": 74.9,
       "rain_avg_deviation": 0.0,
       "rain_precision": 29.0,
-      "rain_recall": 69.8,
-      "rain_f1": 41.0,
+      "rain_recall": 69.2,
+      "rain_f1": 40.9,
       "rain_hits": 314,
       "rain_predicted_hours": 1084,
-      "rain_actual_hours": 450,
-      "weather_hits": 190,
-      "weather_total": 282,
+      "rain_actual_hours": 454,
+      "weather_hits": 192,
+      "weather_total": 285,
       "weather_accuracy": 67.4,
-      "score": 84.5
+      "score": 84.1
     },
     "yr": {
-      "samples": 288,
-      "actual_days": 98,
-      "temp_error": 1.08,
-      "min_temp_error": 1.27,
-      "max_temp_error": 0.89,
+      "samples": 291,
+      "actual_days": 99,
+      "temp_error": 1.07,
+      "min_temp_error": 1.26,
+      "max_temp_error": 0.88,
       "min_temp_bias": 0.35,
       "max_temp_bias": -0.12,
-      "rain_error": 1.24,
+      "rain_error": 1.23,
       "wind_error": 2.67,
       "wind_bias": -2.28,
-      "rain_bias": -0.63,
-      "rain_timing_score": 68.7,
+      "rain_bias": -0.62,
+      "rain_timing_score": 68.0,
       "rain_avg_deviation": 1.6,
       "rain_precision": 37.4,
-      "rain_recall": 57.8,
-      "rain_f1": 45.4,
+      "rain_recall": 57.3,
+      "rain_f1": 45.3,
       "rain_hits": 260,
       "rain_predicted_hours": 695,
-      "rain_actual_hours": 450,
-      "weather_hits": 200,
-      "weather_total": 282,
-      "weather_accuracy": 70.9,
-      "score": 80.8
+      "rain_actual_hours": 454,
+      "weather_hits": 201,
+      "weather_total": 285,
+      "weather_accuracy": 70.5,
+      "score": 80.5
     }
   }
 }
