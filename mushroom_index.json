@@ -1,24 +1,24 @@
 {
   "Sysslebäck": {
-    "score": 23,
+    "score": 12,
     "season_closed": true,
     "rain14": 36.6,
     "temp14": -3.9
   },
   "Höljes": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 35.1,
     "temp14": -3.5
   },
   "Likenäs": {
-    "score": 23,
+    "score": 12,
     "season_closed": true,
     "rain14": 31.8,
     "temp14": -3.8
   },
   "Branäs": {
-    "score": 23,
+    "score": 12,
     "season_closed": true,
     "rain14": 31.8,
     "temp14": -3.8
@@ -30,7 +30,7 @@
     "temp14": -2.1
   },
   "Ambjörby": {
-    "score": 23,
+    "score": 12,
     "season_closed": true,
     "rain14": 32.2,
     "temp14": -3.8
@@ -48,13 +48,13 @@
     "temp14": -2.4
   },
   "Östmark": {
-    "score": 26,
+    "score": 23,
     "season_closed": true,
     "rain14": 32.3,
     "temp14": -3.5
   },
   "Värnäs": {
-    "score": 26,
+    "score": 13,
     "season_closed": true,
     "rain14": 32.6,
     "temp14": -3.5
@@ -126,7 +126,7 @@
     "temp14": -1.2
   },
   "Kristinehamn": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 33.3,
     "temp14": -0.4
