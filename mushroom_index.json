@@ -24,7 +24,7 @@
     "temp14": -2.8
   },
   "Stöllet": {
-    "score": 31,
+    "score": 12,
     "season_closed": true,
     "rain14": 29.8,
     "temp14": -1.1
@@ -42,13 +42,13 @@
     "temp14": -2.6
   },
   "Torsby": {
-    "score": 31,
+    "score": 12,
     "season_closed": true,
     "rain14": 30.8,
     "temp14": -1.4
   },
   "Östmark": {
-    "score": 23,
+    "score": 12,
     "season_closed": true,
     "rain14": 32.0,
     "temp14": -2.4
@@ -90,13 +90,13 @@
     "temp14": -1.0
   },
   "Ekshärad": {
-    "score": 31,
+    "score": 12,
     "season_closed": true,
     "rain14": 25.5,
     "temp14": -1.2
   },
   "Råda": {
-    "score": 31,
+    "score": 23,
     "season_closed": true,
     "rain14": 23.1,
     "temp14": -1.2
@@ -132,7 +132,7 @@
     "temp14": 0.3
   },
   "Lesjöfors": {
-    "score": 31,
+    "score": 23,
     "season_closed": true,
     "rain14": 25.0,
     "temp14": -1.3
@@ -150,7 +150,7 @@
     "temp14": -0.1
   },
   "Grums": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 29.6,
     "temp14": -0.1
@@ -174,13 +174,13 @@
     "temp14": -1.4
   },
   "Åmotfors": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 30.6,
     "temp14": -0.8
   },
   "Edane": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 32.6,
     "temp14": -0.5
