@@ -60,7 +60,7 @@
     "temp14": -2.4
   },
   "Lekvattnet": {
-    "score": 31,
+    "score": 13,
     "season_closed": true,
     "rain14": 31.9,
     "temp14": -1.6
@@ -72,19 +72,19 @@
     "temp14": -2.6
   },
   "Sunne": {
-    "score": 31,
+    "score": 23,
     "season_closed": true,
     "rain14": 31.9,
     "temp14": -0.7
   },
   "Munkfors": {
-    "score": 31,
+    "score": 13,
     "season_closed": true,
     "rain14": 26.4,
     "temp14": -0.7
   },
   "Hagfors": {
-    "score": 31,
+    "score": 13,
     "season_closed": true,
     "rain14": 21.0,
     "temp14": -1.0
@@ -96,7 +96,7 @@
     "temp14": -1.2
   },
   "Råda": {
-    "score": 23,
+    "score": 13,
     "season_closed": true,
     "rain14": 23.1,
     "temp14": -1.2
@@ -108,19 +108,19 @@
     "temp14": -0.3
   },
   "Kil": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 33.0,
     "temp14": -0.6
   },
   "Filipstad": {
-    "score": 31,
+    "score": 12,
     "season_closed": true,
     "rain14": 25.5,
     "temp14": -0.5
   },
   "Storfors": {
-    "score": 31,
+    "score": 12,
     "season_closed": true,
     "rain14": 27.4,
     "temp14": -0.4
@@ -132,63 +132,63 @@
     "temp14": 0.3
   },
   "Lesjöfors": {
-    "score": 23,
+    "score": 12,
     "season_closed": true,
     "rain14": 25.0,
     "temp14": -1.3
   },
   "Nykroppa": {
-    "score": 31,
+    "score": 12,
     "season_closed": true,
     "rain14": 25.5,
     "temp14": -0.6
   },
   "Karlstad": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 32.9,
     "temp14": -0.1
   },
   "Grums": {
-    "score": 35,
+    "score": 26,
     "season_closed": true,
     "rain14": 29.6,
     "temp14": -0.1
   },
   "Säffle": {
-    "score": 31,
+    "score": 35,
     "season_closed": true,
     "rain14": 30.0,
     "temp14": 0.7
   },
   "Arvika": {
-    "score": 31,
+    "score": 26,
     "season_closed": true,
     "rain14": 31.0,
     "temp14": -0.3
   },
   "Charlottenberg": {
-    "score": 31,
+    "score": 12,
     "season_closed": true,
-    "rain14": 34.0,
-    "temp14": -1.4
+    "rain14": 37.0,
+    "temp14": -0.7
   },
   "Åmotfors": {
-    "score": 35,
+    "score": 26,
     "season_closed": true,
-    "rain14": 30.6,
-    "temp14": -0.8
+    "rain14": 34.0,
+    "temp14": -0.1
   },
   "Edane": {
-    "score": 31,
+    "score": 23,
     "season_closed": true,
-    "rain14": 32.6,
-    "temp14": -0.5
+    "rain14": 37.1,
+    "temp14": 0.2
   },
   "Vålberg": {
-    "score": 31,
+    "score": 26,
     "season_closed": true,
-    "rain14": 30.9,
-    "temp14": -0.3
+    "rain14": 34.8,
+    "temp14": 0.4
   }
 }
