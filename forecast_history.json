@@ -16685,8 +16685,8 @@
       "weathercode": 3
     },
     "2026-12-26": {
-      "minTemp": 3.4,
-      "maxTemp": 7.7,
+      "minTemp": 3.6,
+      "maxTemp": 7.6,
       "rainAmount": 3.3,
       "windSpeed": 13.7,
       "rainHours": [
@@ -16791,7 +16791,7 @@
       "min_temp_error": 1.22,
       "max_temp_error": 0.87,
       "min_temp_bias": 0.33,
-      "max_temp_bias": -0.12,
+      "max_temp_bias": -0.11,
       "rain_error": 1.22,
       "wind_error": 2.62,
       "wind_bias": -2.24,
