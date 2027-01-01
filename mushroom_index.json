@@ -84,7 +84,7 @@
     "temp14": 2.2
   },
   "Hagfors": {
-    "score": 13,
+    "score": 10,
     "season_closed": true,
     "rain14": 29.5,
     "temp14": 1.8
@@ -96,7 +96,7 @@
     "temp14": 1.3
   },
   "Råda": {
-    "score": 13,
+    "score": 10,
     "season_closed": true,
     "rain14": 29.7,
     "temp14": 1.8
@@ -108,7 +108,7 @@
     "temp14": 2.6
   },
   "Kil": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 36.3,
     "temp14": 2.5
@@ -150,7 +150,7 @@
     "temp14": 2.9
   },
   "Grums": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 29.9,
     "temp14": 2.9
@@ -186,7 +186,7 @@
     "temp14": 2.5
   },
   "Vålberg": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 30.4,
     "temp14": 2.8
