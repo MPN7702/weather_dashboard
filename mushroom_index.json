@@ -66,7 +66,7 @@
     "temp14": 1.6
   },
   "Bograngen": {
-    "score": 17,
+    "score": 19,
     "season_closed": true,
     "rain14": 42.5,
     "temp14": 0.1
@@ -108,7 +108,7 @@
     "temp14": 2.6
   },
   "Kil": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 36.3,
     "temp14": 2.5
@@ -144,19 +144,19 @@
     "temp14": 1.9
   },
   "Karlstad": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 36.3,
     "temp14": 2.9
   },
   "Grums": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 29.9,
     "temp14": 2.9
   },
   "Säffle": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 36.5,
     "temp14": 3.6
@@ -168,7 +168,7 @@
     "temp14": 2.5
   },
   "Charlottenberg": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 32.8,
     "temp14": 1.9
@@ -186,7 +186,7 @@
     "temp14": 2.5
   },
   "Vålberg": {
-    "score": 12,
+    "score": 13,
     "season_closed": true,
     "rain14": 30.4,
     "temp14": 2.8
